@@ -34,7 +34,7 @@ The Challenge was to build a no/low-code conversational AI agent using Vertex AI
 
 ## Installation and Setup    
 ### Setup 
-1. Run `git clone https://github.com/himanshu-skid19/GoogleVertexAIHackathon.git`
+1. Run `git clone https://github.com/mayank21072004/Skill_Forge`
 2. Go to the directory by running `cd GoogleVertexAIHackathon`
 3. Make sure to add your api keys in `config.py`
 4. Create your `credentials.json` from google cloud auth and add it here.
@@ -91,10 +91,3 @@ make -j2
 ├── tts.py
 └── vertex_agent.py
 ```
-
-## Team Members
-
-1. Himanshu Singhal - [@himanshu-skid19](https://github.com/himanshu-skid19)
-2. Sarthak Kapoor - [@sarthakkapoor44](https://github.com/sarthakkapoor44)
-3. Saundarya Keshari - [@jazzsterq](https://github.com/jazzsterq)
-4. Tanay Goenka - [@GreekGod01](https://github.com/GreekGod01)
